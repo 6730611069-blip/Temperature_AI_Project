@@ -5,3 +5,7 @@ lstm_training_history.csv
 lstm_tuned_model.keras
 lstm_tuned_training_history.csv
 prediction_results.csv
+best_model_name.txt
+actual_vs_predicted.png
+model_comparison.png
+error_distribution.png

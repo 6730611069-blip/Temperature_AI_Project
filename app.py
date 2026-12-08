@@ -91,9 +91,7 @@ def load_data():
 
 df = load_data()
 
-model_name = (
-    BASE / "best_model_name.txt"
-).read_text(encoding="utf-8").strip()
+model_name = "LSTM Tuned"
 
 last_date = df["Date"].max()
 
@@ -425,24 +423,8 @@ metric = st.selectbox(
 
 st.bar_chart(results[metric])
 
-c1, c2 = st.columns(2)
 
-with c1:
-    st.subheader("Actual vs Predicted")
-    st.image(
-        str(BASE / "actual_vs_predicted.png")
-    )
 
-with c2:
-    st.subheader("Model Comparison")
-    st.image(
-        str(BASE / "model_comparison.png")
-    )
-
-with st.expander("ดูกราฟ Error Distribution"):
-    st.image(
-        str(BASE / "error_distribution.png")
-    )
 
 st.divider()
 

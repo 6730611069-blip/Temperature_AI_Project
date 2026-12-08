@@ -54,19 +54,7 @@ https://hatyai-temperature-ai.streamlit.app/
 - แสดงกราฟอุณหภูมิย้อนหลังและผลพยากรณ์
 - แสดงผลการเปรียบเทียบโมเดล
 
-##  ผลการประเมินโมเดล
 
-### Model Comparison
-
-![Model Comparison](model_comparison.png)
-
-### Actual vs Predicted
-
-![Actual vs Predicted](actual_vs_predicted.png)
-
-### Error Distribution
-
-![Error Distribution](error_distribution.png)
 
 ##  วิธีใช้งานเว็บไซต์
 
