@@ -26,6 +26,13 @@ st.markdown("""
     background-color: #0f172a;
     color: #f8fafc;
 }
+[data-testid="stMetricLabel"] p {
+    color: #f8fafc !important;
+}
+
+[data-testid="stWidgetLabel"] p {
+    color: #f8fafc !important;
+}
 [data-testid="stSidebar"] {
     display: none;
 }
