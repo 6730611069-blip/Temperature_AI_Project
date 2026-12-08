@@ -1,6 +1,7 @@
 .venv/
 __pycache__/
-*.pyc
-.env
-.streamlit/secrets.toml
-.vscode/
+lstm_model.keras
+lstm_training_history.csv
+lstm_tuned_model.keras
+lstm_tuned_training_history.csv
+prediction_results.csv
