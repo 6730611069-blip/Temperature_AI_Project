@@ -2,7 +2,7 @@
 import streamlit as st
 import pandas as pd
 import numpy as np
-import tensorflow as tf
+
 import joblib
 import plotly.graph_objects as go
 from pathlib import Path
@@ -66,6 +66,8 @@ st.markdown("""
 
 @st.cache_resource
 def load_resources():
+    import tensorflow as tf
+
     model = tf.keras.models.load_model(
         BASE / "best_temperature_model.keras",
         compile=False
